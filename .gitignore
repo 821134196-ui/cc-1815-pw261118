@@ -32,3 +32,13 @@ test-results/
 *.sqlite3-shm
 *.sqlite3-journal
 !*.traineddata.gz
+
+# C++ build outputs / generated artifacts
+build/
+build_asan/
+*.obj
+*.pdb
+*.ilk
+*.exe
+data/
+results/
